@@ -241,7 +241,7 @@ public class Bank {
         var account = Optional.ofNullable(accounts.get(id));
 
         if (account.isEmpty()) {
-            throw new InvalidAmountException("Invalid bank id");
+            throw new AccountNotFoundException(id);
         }
 
         return account.get();
