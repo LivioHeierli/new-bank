@@ -105,13 +105,13 @@ origin for local development.
 
 ## Acceptance criteria
 
-- [ ] `./mvnw spring-boot:run` starts the app and it responds on `localhost:8080`.
-- [ ] All endpoints listed above (or your adjusted equivalents) work via `curl`/Postman.
-- [ ] Domain exceptions are translated into JSON error responses with appropriate status codes, no
+- [x] `./mvnw spring-boot:run` starts the app and it responds on `localhost:8080`.
+- [x] All endpoints listed above (or your adjusted equivalents) work via `curl`/Postman.
+- [x] Domain exceptions are translated into JSON error responses with appropriate status codes, no
       raw 500s for expected error cases (invalid amount, invalid date, unknown account id).
-- [ ] CORS is configured for the local Vite origin.
-- [ ] `AccountFactory` bug (see above) is fixed or explicitly documented as a deliberate decision.
-- [ ] `./mvnw test` passes, including new controller-level tests.
+- [x] CORS is configured for the local Vite origin.
+- [x] `AccountFactory` bug (see above) is fixed or explicitly documented as a deliberate decision.
+- [x] `./mvnw test` passes, including new controller-level tests.
 
 ## Stretch goals (optional)
 
